@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-dashboard",
+  "version": "3.0.0",
+  "description": "Live portfolio dashboard — no IBKR gateway needed. Uses Finnhub for prices, news & earnings.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-fetch": "^2.7.0",
+    "rss-parser": "^3.13.0",
+    "yahoo-finance2": "^3.13.2"
+  }
+}

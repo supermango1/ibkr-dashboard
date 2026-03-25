@@ -1,0 +1,36 @@
+{
+  "account": {
+    "id": "U24204124",
+    "name": "Theodore Clarke",
+    "baseCurrency": "GBP",
+    "type": "Individual"
+  },
+  "holdings": [
+    { "ticker": "2419.HK", "finnhubSymbol": "2419.HK", "name": "Haichang Ocean Park", "exchange": "SEHK", "currency": "HKD", "position": 500, "avgCost": 71.80 },
+    { "ticker": "7203.T", "finnhubSymbol": "7203.T", "name": "Toyota Motor", "exchange": "TSEJ", "currency": "JPY", "position": 700, "avgCost": 3258.2 },
+    { "ticker": "8058.T", "finnhubSymbol": "8058.T", "name": "Mitsubishi Corp", "exchange": "TSEJ", "currency": "JPY", "position": 300, "avgCost": 5412.0 },
+    { "ticker": "AG", "finnhubSymbol": "AG", "name": "First Majestic Silver", "exchange": "NYSE", "currency": "USD", "position": 115, "avgCost": 19.20 },
+    { "ticker": "AGI", "finnhubSymbol": "AGI", "name": "Alamos Gold", "exchange": "NYSE", "currency": "USD", "position": 270, "avgCost": 40.36 },
+    { "ticker": "AIGA.L", "finnhubSymbol": "AIGA.L", "name": "L&G AI Powered Global Equity", "exchange": "LSE", "currency": "GBP", "position": 1500, "avgCost": 6.2275 },
+    { "ticker": "ARU.AX", "finnhubSymbol": "ARU.AX", "name": "Arafura Rare Earths", "exchange": "ASX", "currency": "AUD", "position": 20000, "avgCost": 0.280 },
+    { "ticker": "CMOD.L", "finnhubSymbol": "CMOD.L", "name": "Invesco Bloomberg Commodity ETF", "exchange": "LSE", "currency": "USD", "position": 865.76, "avgCost": 31.647 },
+    { "ticker": "EQNR", "finnhubSymbol": "EQNR", "name": "Equinor ASA", "exchange": "NYSE", "currency": "USD", "position": 675, "avgCost": 39.38 },
+    { "ticker": "FSM", "finnhubSymbol": "FSM", "name": "Fortuna Mining", "exchange": "NYSE", "currency": "USD", "position": 300, "avgCost": 9.09 },
+    { "ticker": "GROY", "finnhubSymbol": "GROY", "name": "Gold Royalty Corp", "exchange": "AMEX", "currency": "USD", "position": 3250, "avgCost": 3.183 },
+    { "ticker": "ILU.AX", "finnhubSymbol": "ILU.AX", "name": "Iluka Resources", "exchange": "ASX", "currency": "AUD", "position": 2460, "avgCost": 5.86 },
+    { "ticker": "KAP.L", "finnhubSymbol": "KAP.L", "name": "Jubilee Metals", "exchange": "LSE", "currency": "GBP", "position": 61, "avgCost": 74.9 },
+    { "ticker": "KCN.AX", "finnhubSymbol": "KCN.AX", "name": "Kingsgate Consolidated", "exchange": "ASX", "currency": "AUD", "position": 2130, "avgCost": 4.30 },
+    { "ticker": "KGH.WA", "finnhubSymbol": "KGH.WA", "name": "KGHM Polska Miedz", "exchange": "WSE", "currency": "PLN", "position": 213, "avgCost": 265.30 },
+    { "ticker": "LYC.AX", "finnhubSymbol": "LYC.AX", "name": "Lynas Rare Earths", "exchange": "ASX", "currency": "AUD", "position": 1000, "avgCost": 18.95 },
+    { "ticker": "NEWP", "finnhubSymbol": "NEWP", "name": "New Pacific Metals", "exchange": "AMEX", "currency": "USD", "position": 300, "avgCost": 3.57 },
+    { "ticker": "PAAS", "finnhubSymbol": "PAAS", "name": "Pan American Silver", "exchange": "NYSE", "currency": "USD", "position": 207.59, "avgCost": 49.23 },
+    { "ticker": "SVM", "finnhubSymbol": "SVM", "name": "Silvercorp Metals", "exchange": "AMEX", "currency": "USD", "position": 667.36, "avgCost": 9.29 },
+    { "ticker": "TXG.TO", "finnhubSymbol": "TXG.TO", "name": "Torex Gold Resources", "exchange": "TSE", "currency": "CAD", "position": 290.57, "avgCost": 56.89 },
+    { "ticker": "U96.SI", "finnhubSymbol": "U96.SI", "name": "Sembcorp Industries", "exchange": "SGX", "currency": "SGD", "position": 1200, "avgCost": 6.31 }
+  ],
+  "cash": [
+    { "currency": "CAD", "amount": 37.05 },
+    { "currency": "GBP", "amount": 78.50 },
+    { "currency": "USD", "amount": 32.59 }
+  ]
+}
